@@ -1,6 +1,6 @@
 # Charts in MAUI Blazor Hybrid App
 
-A demonstration of Blazor chart components integrated into a [.NET MAUI Blazor Hybrid](https://www.syncfusion.com/blogs/post/maui-blazor-hybrid-app-web-ui) application, showcasing data visualization across Android, iOS, macOS (Mac Catalyst), and Windows platforms.
+A demonstration of [Blazor chart](https://www.syncfusion.com/blazor-components/blazor-charts) components integrated into a [.NET MAUI Blazor Hybrid](https://www.syncfusion.com/blogs/post/maui-blazor-hybrid-app-web-ui) application, showcasing data visualization across Android, iOS, macOS (Mac Catalyst), and Windows platforms.
 
 ## Overview
 
